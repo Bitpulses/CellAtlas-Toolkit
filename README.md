@@ -1,4 +1,4 @@
-# CellAtlas Explorer
+# CellAtlas-Toolkit
 
 An interactive single-cell RNA-seq analysis platform built with Streamlit and Scanpy.
 
@@ -20,7 +20,7 @@ An interactive single-cell RNA-seq analysis platform built with Streamlit and Sc
 
 ```bash
 # 1. Clone the repository
-cd CellAtlas_Explorer
+cd CellAtlas-Toolkit
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -35,8 +35,8 @@ streamlit run app.py
 
 ```bash
 # 1. create env
-conda create -n cellatlas_explorer python=3.10
-conda activate cellatlas_explorer
+conda create -n cellatlas_toolkit python=3.10
+conda activate cellatlas_toolkit
 
 # install packages
 conda install streamlit scanpy plotly adjustText
